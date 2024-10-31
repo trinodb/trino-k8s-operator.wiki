@@ -16,19 +16,13 @@ The Trino k8s operator project organizes regular meetings with contributors to i
 
 **Topics, notes, action items, decisions** 
 
-Trino k8s operator meeting
+High-level agenda is just introductions and then discussion on next steps
 
-Attendees
+Intros (volunteered:
 
-manfred, martin, dain, soenke, sebastian, jan, chad chopper, star, manish
-
-Intros (volunteered)
-
-- nikaly vkcloud (interested in operator, currently helm chart)
-
+- Nikolay from vkcloud interested in operator, currently helm chart)
 - chad chopper - genus - starburst customer, started on trino, want operator to
   manage open source trino, with gateway
-
 - soenke, sebastian - stackable, have operator, interested to collab
 
 - manish, marton - apple, have operator, running it in prod for 3-4 years, interested to collab and cont
